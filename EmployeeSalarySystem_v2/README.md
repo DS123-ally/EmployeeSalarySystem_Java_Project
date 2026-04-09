@@ -206,4 +206,4 @@ This project is ideal for:
 
 ---
 
-*Built with ❤️ using Java Swing + MySQL*
+*Built with ❤️ using Java Swing By Dinesh*
